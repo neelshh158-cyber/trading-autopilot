@@ -334,5 +334,33 @@
     "charges": 4.98,
     "net": 60.09,
     "equityAfter": 9951.75
+  },
+  {
+    "id": "2026-12-01-KOTAKBANK-P1",
+    "date": "2026-12-01",
+    "symbol": "KOTAKBANK",
+    "yahoo": "KOTAKBANK.NS",
+    "angel": "KOTAKBANK-EQ",
+    "side": "LONG",
+    "qty": 9,
+    "entry": 516.96,
+    "stop": 511.55,
+    "target": 524.45,
+    "riskPerShare": 5.410000000000025,
+    "riskAmt": 46.35,
+    "openedAt": "2026-12-01T04:05:05.000Z",
+    "openedHm": "09:35",
+    "lastCandleTs": 1796112900000,
+    "orderId": "P1",
+    "slOrderId": null,
+    "reason": "close 516.7 above range high 514.5, volume 1.7x",
+    "exit": 524.19,
+    "exitReason": "target (settled late)",
+    "closedAt": "2026-12-01T08:20:00.000Z",
+    "closedHm": "13:50",
+    "gross": 65.07,
+    "charges": 4.98,
+    "net": 60.09,
+    "equityAfter": 9951.75
   }
 ]

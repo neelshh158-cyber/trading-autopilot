@@ -129,15 +129,42 @@
         "net": 31.69,
         "trades": 1,
         "stopped": null
+      },
+      "2026-12-03": {
+        "startEquity": 9983.44,
+        "net": 0,
+        "trades": 1,
+        "stopped": null
       }
     }
   },
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-03-ICICIBANK-P1",
+      "date": "2026-12-03",
+      "symbol": "ICICIBANK",
+      "yahoo": "ICICIBANK.NS",
+      "angel": "ICICIBANK-EQ",
+      "side": "SHORT",
+      "qty": 3,
+      "entry": 1651.17,
+      "stop": 1667.9,
+      "target": 1628.15,
+      "riskPerShare": 16.730000000000018,
+      "riskAmt": 47.7,
+      "openedAt": "2026-12-03T04:15:05.050Z",
+      "openedHm": "09:45",
+      "lastCandleTs": 1796285400000,
+      "orderId": "P1",
+      "slOrderId": null,
+      "reason": "close 1652 below range low 1654.199951171875, volume 1.7x"
+    }
+  ],
   "today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "signalled": {
-      "BHARTIARTL": true
+      "ICICIBANK": true
     }
   },
-  "updatedAt": "2026-12-02T10:00:05.090Z"
+  "updatedAt": "2026-12-03T08:15:05.412Z"
 }

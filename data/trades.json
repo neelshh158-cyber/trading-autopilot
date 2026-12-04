@@ -418,5 +418,33 @@
     "charges": 5.24,
     "net": 28.81,
     "equityAfter": 10012.25
+  },
+  {
+    "id": "2026-12-04-SBIN-P1",
+    "date": "2026-12-04",
+    "symbol": "SBIN",
+    "yahoo": "SBIN.NS",
+    "angel": "SBIN-EQ",
+    "side": "LONG",
+    "qty": 5,
+    "entry": 1119.66,
+    "stop": 1109.5,
+    "target": 1133.5,
+    "riskPerShare": 10.160000000000082,
+    "riskAmt": 48,
+    "openedAt": "2026-12-04T04:42:43.186Z",
+    "openedHm": "10:12",
+    "lastCandleTs": 1796361300000,
+    "orderId": "P1",
+    "slOrderId": null,
+    "reason": "close 1119.1 above range high 1118.4000244140625, volume 4.7x",
+    "exit": 1132.93,
+    "exitReason": "target",
+    "closedAt": "2026-12-04T05:20:05.091Z",
+    "closedHm": "10:50",
+    "gross": 66.35,
+    "charges": 5.98,
+    "net": 60.37,
+    "equityAfter": 10072.62
   }
 ]

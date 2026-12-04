@@ -2,9 +2,9 @@
   "ledger": {
     "deposit": 10000,
     "floor": 5000,
-    "realised": 12.25,
-    "charges": 79.43,
-    "trades": 14,
+    "realised": 72.62,
+    "charges": 85.41,
+    "trades": 15,
     "principalProtected": false,
     "halted": false,
     "haltReason": null,
@@ -135,15 +135,22 @@
         "net": 28.81,
         "trades": 1,
         "stopped": null
+      },
+      "2026-12-04": {
+        "startEquity": 10012.25,
+        "net": 60.37,
+        "trades": 1,
+        "stopped": null
       }
     }
   },
   "positions": [],
   "today": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "signalled": {
-      "ICICIBANK": true
+      "SBIN": true,
+      "HDFCBANK": true
     }
   },
-  "updatedAt": "2026-12-03T10:00:05.091Z"
+  "updatedAt": "2026-12-04T10:00:05.099Z"
 }

@@ -147,16 +147,42 @@
         "net": -55.19,
         "trades": 1,
         "stopped": null
+      },
+      "2026-12-09": {
+        "startEquity": 10017.43,
+        "net": 0,
+        "trades": 1,
+        "stopped": null
       }
     }
   },
-  "positions": [],
+  "positions": [
+    {
+      "id": "2026-12-09-RELIANCE-P1",
+      "date": "2026-12-09",
+      "symbol": "RELIANCE",
+      "yahoo": "RELIANCE.NS",
+      "angel": "RELIANCE-EQ",
+      "side": "SHORT",
+      "qty": 6,
+      "entry": 1317.34,
+      "stop": 1326,
+      "target": 1306,
+      "riskPerShare": 8.660000000000082,
+      "riskAmt": 48,
+      "openedAt": "2026-12-09T04:25:05.074Z",
+      "openedHm": "09:55",
+      "lastCandleTs": 1796794800000,
+      "orderId": "P1",
+      "slOrderId": null,
+      "reason": "close 1318 below range low 1319.5, volume 1.4x"
+    }
+  ],
   "today": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "signalled": {
-      "SBIN": true,
-      "LT": true
+      "RELIANCE": true
     }
   },
-  "updatedAt": "2026-12-08T06:55:08.120Z"
+  "updatedAt": "2026-12-09T05:45:05.365Z"
 }

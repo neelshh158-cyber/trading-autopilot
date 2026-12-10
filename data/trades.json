@@ -474,5 +474,33 @@
     "charges": 4.83,
     "net": -55.19,
     "equityAfter": 10017.43
+  },
+  {
+    "id": "2026-12-09-RELIANCE-P1",
+    "date": "2026-12-09",
+    "symbol": "RELIANCE",
+    "yahoo": "RELIANCE.NS",
+    "angel": "RELIANCE-EQ",
+    "side": "SHORT",
+    "qty": 6,
+    "entry": 1317.34,
+    "stop": 1326,
+    "target": 1306,
+    "riskPerShare": 8.660000000000082,
+    "riskAmt": 48,
+    "openedAt": "2026-12-09T04:25:05.074Z",
+    "openedHm": "09:55",
+    "lastCandleTs": 1796801400000,
+    "orderId": "P1",
+    "slOrderId": null,
+    "reason": "close 1318 below range low 1319.5, volume 1.4x",
+    "exit": 1306.65,
+    "exitReason": "target (settled late)",
+    "closedAt": "2026-12-09T07:35:00.000Z",
+    "closedHm": "13:05",
+    "gross": 64.14,
+    "charges": 8.35,
+    "net": 55.79,
+    "equityAfter": 10073.22
   }
 ]

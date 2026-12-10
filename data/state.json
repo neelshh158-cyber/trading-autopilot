@@ -2,9 +2,9 @@
   "ledger": {
     "deposit": 10000,
     "floor": 5000,
-    "realised": 17.43,
-    "charges": 90.24,
-    "trades": 16,
+    "realised": 73.22,
+    "charges": 98.59,
+    "trades": 17,
     "principalProtected": false,
     "halted": false,
     "haltReason": null,
@@ -150,6 +150,12 @@
       },
       "2026-12-09": {
         "startEquity": 10017.43,
+        "net": 55.79,
+        "trades": 1,
+        "stopped": null
+      },
+      "2026-12-10": {
+        "startEquity": 10017.43,
         "net": 0,
         "trades": 1,
         "stopped": null
@@ -158,31 +164,31 @@
   },
   "positions": [
     {
-      "id": "2026-12-09-RELIANCE-P1",
-      "date": "2026-12-09",
-      "symbol": "RELIANCE",
-      "yahoo": "RELIANCE.NS",
-      "angel": "RELIANCE-EQ",
+      "id": "2026-12-10-BHARTIARTL-P2",
+      "date": "2026-12-10",
+      "symbol": "BHARTIARTL",
+      "yahoo": "BHARTIARTL.NS",
+      "angel": "BHARTIARTL-EQ",
       "side": "SHORT",
-      "qty": 6,
-      "entry": 1317.34,
-      "stop": 1326,
-      "target": 1306,
-      "riskPerShare": 8.660000000000082,
-      "riskAmt": 48,
-      "openedAt": "2026-12-09T04:25:05.074Z",
-      "openedHm": "09:55",
-      "lastCandleTs": 1796794800000,
-      "orderId": "P1",
+      "qty": 2,
+      "entry": 2004.5,
+      "stop": 2025.55,
+      "target": 1975.45,
+      "riskPerShare": 21.049999999999955,
+      "riskAmt": 40.1,
+      "openedAt": "2026-12-10T05:55:05.061Z",
+      "openedHm": "11:25",
+      "lastCandleTs": 1796882700000,
+      "orderId": "P2",
       "slOrderId": null,
-      "reason": "close 1318 below range low 1319.5, volume 1.4x"
+      "reason": "close 2005.5 below range low 2015.199951171875, volume 32.1x"
     }
   ],
   "today": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "signalled": {
-      "RELIANCE": true
+      "BHARTIARTL": true
     }
   },
-  "updatedAt": "2026-12-09T05:45:05.365Z"
+  "updatedAt": "2026-12-10T06:10:05.405Z"
 }

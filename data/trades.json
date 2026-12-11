@@ -558,5 +558,33 @@
     "charges": 4.24,
     "net": 20.36,
     "equityAfter": 10093.58
+  },
+  {
+    "id": "2026-12-10-BHARTIARTL-P2",
+    "date": "2026-12-10",
+    "symbol": "BHARTIARTL",
+    "yahoo": "BHARTIARTL.NS",
+    "angel": "BHARTIARTL-EQ",
+    "side": "SHORT",
+    "qty": 2,
+    "entry": 2004.5,
+    "stop": 2025.55,
+    "target": 1975.45,
+    "riskPerShare": 21.049999999999955,
+    "riskAmt": 40.1,
+    "openedAt": "2026-12-10T05:55:05.061Z",
+    "openedHm": "11:25",
+    "lastCandleTs": 1796895300000,
+    "orderId": "P2",
+    "slOrderId": null,
+    "reason": "close 2005.5 below range low 2015.199951171875, volume 32.1x",
+    "exit": 1992.2,
+    "exitReason": "square-off (settled late)",
+    "closedAt": "2026-12-10T09:40:00.000Z",
+    "closedHm": "15:10",
+    "gross": 24.6,
+    "charges": 4.24,
+    "net": 20.36,
+    "equityAfter": 10093.58
   }
 ]

@@ -2,9 +2,9 @@
   "ledger": {
     "deposit": 10000,
     "floor": 5000,
-    "realised": 73.22,
-    "charges": 98.59,
-    "trades": 17,
+    "realised": 93.58,
+    "charges": 102.83,
+    "trades": 18,
     "principalProtected": false,
     "halted": false,
     "haltReason": null,
@@ -156,39 +156,22 @@
       },
       "2026-12-10": {
         "startEquity": 10017.43,
-        "net": 0,
+        "net": 20.36,
         "trades": 1,
+        "stopped": null
+      },
+      "2026-12-11": {
+        "startEquity": 10073.22,
+        "net": 0,
+        "trades": 0,
         "stopped": null
       }
     }
   },
-  "positions": [
-    {
-      "id": "2026-12-10-BHARTIARTL-P2",
-      "date": "2026-12-10",
-      "symbol": "BHARTIARTL",
-      "yahoo": "BHARTIARTL.NS",
-      "angel": "BHARTIARTL-EQ",
-      "side": "SHORT",
-      "qty": 2,
-      "entry": 2004.5,
-      "stop": 2025.55,
-      "target": 1975.45,
-      "riskPerShare": 21.049999999999955,
-      "riskAmt": 40.1,
-      "openedAt": "2026-12-10T05:55:05.061Z",
-      "openedHm": "11:25",
-      "lastCandleTs": 1796882700000,
-      "orderId": "P2",
-      "slOrderId": null,
-      "reason": "close 2005.5 below range low 2015.199951171875, volume 32.1x"
-    }
-  ],
+  "positions": [],
   "today": {
-    "date": "2026-12-10",
-    "signalled": {
-      "BHARTIARTL": true
-    }
+    "date": "2026-12-11",
+    "signalled": {}
   },
-  "updatedAt": "2026-12-10T06:10:05.405Z"
+  "updatedAt": "2026-12-11T05:30:08.503Z"
 }
